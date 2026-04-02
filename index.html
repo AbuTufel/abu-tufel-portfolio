@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abu Studio | Luxury Web Design Agency</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background: radial-gradient(circle at top, #0f172a, #020617);
+color:white;
+}
+
+/* NAV */
+nav{
+position:fixed;
+width:100%;
+display:flex;
+justify-content:space-between;
+padding:18px 60px;
+z-index:1000;
+}
+
+nav.scrolled{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:14px;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:52px;
+max-width:900px;
+}
+
+.gradient{
+background:linear-gradient(45deg,#38bdf8,#22c55e);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero p{
+margin-top:15px;
+opacity:0.7;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 34px;
+border-radius:12px;
+background:linear-gradient(45deg,#3b82f6,#06b6d4);
+text-decoration:none;
+color:white;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+box-shadow:0 0 25px rgba(59,130,246,0.6);
+}
+
+/* FLOAT CTA */
+.float-btn{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+padding:15px 20px;
+border-radius:50px;
+color:white;
+text-decoration:none;
+font-size:14px;
+box-shadow:0 0 20px rgba(0,255,100,0.5);
+}
+
+/* SECTION */
+section{
+padding:100px 20px;
+text-align:center;
+}
+
+.title{
+font-size:34px;
+}
+
+/* CARDS */
+.flex{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+margin-top:40px;
+}
+
+.card{
+width:300px;
+margin:20px;
+padding:20px;
+border-radius:20px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(15px);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-12px) scale(1.03);
+box-shadow:0 0 30px rgba(0,255,255,0.2);
+}
+
+/* PROJECT (UPGRADED) */
+.project{
+text-decoration:none;
+color:white;
+overflow:hidden;
+}
+
+.project img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:15px;
+margin-bottom:10px;
+}
+
+/* TESTIMONIAL */
+.testimonial{
+max-width:700px;
+margin:30px auto;
+padding:30px;
+background:rgba(255,255,255,0.05);
+border-radius:15px;
+}
+
+/* PRICING */
+.price{
+font-size:28px;
+color:#38bdf8;
+margin:10px 0;
+}
+
+/* ANIMATION */
+.reveal{
+opacity:0;
+transform:translateY(40px);
+transition:0.8s;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+<h2>Abu Studio</h2>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#projects">Work</a></li>
+<li><a href="#pricing">Pricing</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h1>We Build <span class="gradient">Conversion-Focused Websites</span> That Bring You Clients</h1>
+<p>Not just design — we create business assets that generate revenue</p>
+<a href="#contact" class="btn">Get Started</a>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h2 class="title">Services</h2>
+
+<div class="flex">
+<div class="card reveal">
+<h3>Premium UI Design</h3>
+<p>Modern luxury interfaces that build trust instantly</p>
+</div>
+
+<div class="card reveal">
+<h3>Business Websites</h3>
+<p>Turn visitors into leads and paying clients</p>
+</div>
+
+<div class="card reveal">
+<h3>Landing Pages</h3>
+<p>Optimized for ads, sales & conversion</p>
+</div>
+</div>
+</section>
+
+<!-- 🔥 PROJECT SECTION (REAL WORK) -->
+<section id="projects">
+<h2 class="title">Featured Work</h2>
+
+<div class="flex">
+
+<a href="https://your-gym-link.netlify.app" target="_blank" class="card project reveal">
+<img src="gym.png">
+<h3>FitLife Gym Website</h3>
+<p>Fitness website designed to increase signups & engagement</p>
+</a>
+
+<a href="https://your-restaurant-link.netlify.app" target="_blank" class="card project reveal">
+<img src="restaurant.png">
+<h3>Elite Bites Restaurant</h3>
+<p>Luxury restaurant website focused on branding & experience</p>
+</a>
+
+</div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section>
+<h2 class="title">Client Results</h2>
+
+<div class="testimonial reveal">
+<p>"Got my first 5 clients within 2 weeks after launching website!"</p>
+<h4>- Local Business Owner</h4>
+</div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+<h2 class="title">Pricing</h2>
+
+<div class="flex">
+
+<div class="card reveal">
+<h3>Starter</h3>
+<p class="price">₹4,999</p>
+<p>1 Page Website</p>
+</div>
+
+<div class="card reveal">
+<h3>Business</h3>
+<p class="price">₹9,999</p>
+<p>Multi Page Website</p>
+</div>
+
+<div class="card reveal">
+<h3>Premium</h3>
+<p class="price">₹19,999</p>
+<p>Full Custom + SEO</p>
+</div>
+
+</div>
+</section>
+
+<!-- CTA -->
+<section id="contact">
+<h2 class="title">Let’s Build Your Online Presence</h2>
+<a href="https://wa.me/919692496028" class="btn">WhatsApp Now</a>
+</section>
+
+<!-- FLOAT BUTTON -->
+<a href="https://wa.me/919692496028" class="float-btn">Chat</a>
+
+<script>
+
+window.addEventListener("scroll",()=>{
+document.getElementById("nav").classList.toggle("scrolled",window.scrollY>50);
+});
+
+function reveal(){
+let elements=document.querySelectorAll(".reveal");
+elements.forEach(el=>{
+let top=el.getBoundingClientRect().top;
+if(top < window.innerHeight - 100){
+el.classList.add("active");
+}
+});
+}
+
+window.addEventListener("scroll",reveal);
+
+</script>
+
+</body>
+</html>
